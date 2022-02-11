@@ -1,1 +1,3 @@
 - [Home](https://github.com/Fynnyx/KahlifarBots/wiki)
+  - [Kahlifar Bot](https://github.com/Fynnyx/KahlifarBots/wiki/Kahlifar-Bot)
+  - [Security Bot](https://github.com/Fynnyx/KahlifarBots/wiki/Security-Bot)  
