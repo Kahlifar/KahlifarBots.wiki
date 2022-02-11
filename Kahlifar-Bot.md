@@ -56,6 +56,7 @@ Your mcname will be automatically verified and on confirmation it will be added 
 The age and discovery is just information to us so we can know how old our community is and the discovery is to know from where or who the users joined.
 
 ---
+---
 
 
 ### Admin / Mod Commands
