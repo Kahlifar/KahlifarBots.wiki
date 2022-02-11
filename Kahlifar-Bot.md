@@ -89,7 +89,8 @@ The SET parameter will set the status to the value you give.
 
 The NEWS will change the news message in the loop to your set value
 
-
+---
+---
 
 
 ## Features
